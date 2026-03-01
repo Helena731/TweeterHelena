@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TweeterHelena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <nav id="navbar">
+                <a href="#" class="nav-logo">TweeterHelena</a>
+                <a href="#new" class="nav-btn-plus">+</a>
+            </nav>
+        </header>
+
+        <main id="view-container">
+            <!-- Aquí inyectaremos el Feed o el Formulario mediante app.js -->
+            <div id="loading">Cargando la magia...</div>
+        </main>
+    </div>
+
+    <!-- Supabase CDN (Versión para navegador sin npm) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
